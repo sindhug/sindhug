@@ -14,10 +14,11 @@ Before Schovia, I led the machine learning team at Parallel Machines (acquired b
 
 Right now I'm building an agentic coding CLI powered curriculum generator on AWS serverless infrastructure, using frontier AI tools as the teaching surface itself.
 
-## A couple of things I've built here
+## A few things I've built here
 
 - **[xgboost-from-scratch](https://github.com/sindhug/xgboost-from-scratch)**: every number XGBoost computes internally, worked out by hand on a real dataset, then verified against the actual library.
 - **[tinygpt](https://github.com/sindhug/tinygpt)**: a GPT built from scratch in readable PyTorch. Tokenizer, attention, training loop, sampling, all of it.
+- **[mcp-dataframe-qa](https://github.com/sindhug/mcp-dataframe-qa)**: a research-informed MCP server that turns a local dataframe into a natural-language analytics tool. English in, structured analysis out, no arbitrary code execution by default.
 
 ## Elsewhere
 
